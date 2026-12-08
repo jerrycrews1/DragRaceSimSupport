@@ -22,34 +22,60 @@
   <main>
     <a class="back" href="index.html">&larr; Drag Race Sim</a>
     <h1>Privacy Policy</h1>
-    <p class="updated">Updated October 27, 2026</p>
+    <p class="updated">Updated December 8, 2026</p>
 
     <h2>Overview</h2>
-    <p>This policy describes Drag Race Sim and the optional rewarded advertising being introduced in version 1.2.1. Version 1.2 and earlier do not include third-party advertising. We do not operate a server that receives gameplay saves or sell those saves.</p>
+    <p>Drag Race Sim is a racing game you can play without an account. It has optional in-app purchases and optional reward ads. Nerdquad, the developer, does not run a server that receives your game data, and does not sell it.</p>
 
     <h2>Game Data</h2>
-    <p>Driver profiles, garage contents, tuning setups, race results, and career progress are stored on the player's device. If the player turns on <strong>Sync progress with iCloud</strong> in Settings, a copy is saved in their private iCloud database (CloudKit) so progress can sync between devices signed in to the same Apple Account. Earlier versions synced through iCloud key-value storage; the app still reads a save left there so it can be moved over. Nerdquad does not operate a server that receives or reads this game data.</p>
+    <p>Driver profiles, garage contents, tuning setups, race results, and career progress are stored on your iPhone. If you turn on <strong>Sync progress with iCloud</strong> in Settings, a copy is saved in your private iCloud database (CloudKit) so progress can sync between devices signed in to the same Apple Account. Earlier versions synced through iCloud key-value storage; the app still reads a save left there so it can be moved over. Nerdquad cannot read either copy.</p>
 
-    <h2>Game Center</h2>
-    <p>Game Center is optional. When the player signs in, authentication and their Game Center profile are handled by Apple under Apple's privacy policy and the player's Game Center settings. The app does not submit scores or achievements.</p>
+    <h2>Daily Bonus Record</h2>
+    <p>The game keeps a small record of how many daily bonuses were collected today, and the clock readings it uses to tell when a new day starts, in the iPhone's Keychain. It stays on that iPhone, is not synced or sent anywhere, and holds nothing about you. iOS can keep Keychain items after an app is deleted, so this record may still be there if the game is installed again.</p>
+    <p>To confirm the date, the game may ask apple.com for the current time. That request carries no game data, account or identifier. Like any internet request, it shows Apple your IP address.</p>
 
-    <h2>Optional Rewarded Advertising (Version 1.2.1)</h2>
-    <p>You may choose to watch a Google AdMob ad for a stated reward: extra virtual game cash or one second attempt at a lost race. A retry can change the official race and championship result, has no additional entry fee, and pays winnings once. Virtual currency has no real-world cash value. You can decline and keep playing. No banner ads or app-open ads are used, and ads do not appear automatically during racing.</p>
+    <h2>In-App Purchases</h2>
+    <p>Optional purchases (game cash packs, the Rookie Boost and the Pit Pass) are processed by Apple through the App Store. The app never receives your payment details. It keeps a record of credited purchases in your game save, on the device and in your private iCloud database if you turn on sync, so purchased cash isn't lost or added twice. That record is not sent to Nerdquad or to advertisers. Game cash has no real-world value.</p>
+
+    <h2>Optional Reward Ads</h2>
+    <p>You may choose to watch a Google AdMob ad for a stated reward: extra game cash or one second attempt at a lost race. You can always decline and keep playing. No banner ads or app-open ads are used, and ads never appear on their own during racing. With the Pit Pass, bonuses and rematches need no ad.</p>
     <h2>Advertising Data and Diagnostics</h2>
     <p>When you choose an ad, Google's Mobile Ads and User Messaging Platform SDKs may process IP address (including approximate location inferred from it), app- or device-related identifiers, ad views and interactions, product interactions, crash information and performance diagnostics. Google uses this information for advertising delivery and measurement, analytics, and fraud prevention. Gameplay saves are not provided to AdMob by the app.</p>
     <p>The app requests non-personalized ads, does not request Apple's tracking permission and does not access IDFA with tracking authorization. Non-personalized ads still involve advertising and diagnostic data processing. Apple may separately provide aggregated App Store and diagnostic reports according to your device settings.</p>
     <p>See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a>.</p>
     <h2>Your Ad Privacy Choices</h2>
-    <p>Where required, Google's consent message is shown before an ad request. Required privacy controls can be reopened with <strong>Ad privacy choices</strong> in Settings. After you have chosen an ad, opening Settings asks Google's consent service whether those controls apply to you; this check does not request an ad. You may decline advertising and continue racing. Ad availability depends on your connection, consent eligibility and Google's ad supply. Google controls retention of the advertising information it processes as described in its policies.</p>
+    <p>Where required, Google's consent message is shown before an ad request. You can change or withdraw that consent at any time with <strong>Ad privacy choices</strong> in Settings. After you have chosen an ad, opening Settings asks Google's consent service whether those controls apply to you; this check does not request an ad. You may decline advertising and continue racing. Ad availability depends on your connection, consent eligibility and Google's ad supply.</p>
+
+    <h2>Age Range</h2>
+    <p>Some places require apps to know a player's age range and to ask a parent or guardian before a child uses new purchases or ads. At the time of writing that applies to some Apple Accounts in Texas, Utah and Louisiana. For those accounts only, on iOS 26.4 or later, the game asks iOS for the player's age range. Apple shares a range such as under 13, 13 to 17, or 18 and over. It never shares a birth date, and the game asks no one else for an age.</p>
+    <p>The game uses the range on the iPhone to decide two things: whether purchases and reward ads wait for a parent or guardian's approval, and whether ad requests ask Google for its child or teen handling. It keeps those two decisions on the iPhone, not the range itself. Which updates a parent has approved is also kept in your iCloud key-value storage so another of your devices doesn't ask again. If an ad is requested for a player under 18, the request tells Google to apply child or teen handling. Nothing about age is sent to Nerdquad.</p>
+
+    <h2>Crash and Hang Reports</h2>
+    <p>In versions from 1.3.6: when the game crashes, it sends a crash report to Google's Firebase Crashlytics service the next time it opens, so the developer can find and fix the problem. A report holds a technical trace of where the game stopped, the app version, the iOS version, the iPhone model, technical details such as free memory and screen orientation, and an install identifier that Firebase creates for this copy of the game. It does not hold your name, your Apple Account, your game save, your purchases or your location, and it is not used for advertising or to track you. Google processes these reports for the developer under <a href="https://firebase.google.com/support/privacy">Firebase's privacy terms</a> and keeps them for 90 days. Deleting the game stops further reports and discards the install identifier.</p>
+    <p>In versions with <strong>Send diagnostics</strong> in Settings: iOS also gives the app a technical report when the app crashes or stops responding. The app keeps the most recent reports on your device only, and leaves them out of iCloud and computer backups. A report holds the app version, the iOS version, the iPhone model and a technical trace of where the app stopped. It does not hold your name, your Apple Account, your game save, your purchases or your location.</p>
+    <p>The app never sends these reports from iOS on its own. If you choose <strong>Settings &rarr; Send diagnostics</strong>, the app opens an email to the developer with the reports attached. You can read it, remove the attachment or cancel before sending. If you send it, the developer receives the reports and, as with any email, your email address, and uses them only to find and fix problems in the game. Reports are deleted from the device once the email is sent.</p>
 
     <h2>Children</h2>
     <p>Drag Race Sim is a general-audience racing game. The developer does not ask children to provide personal information. Advertising is limited to general-rated content, but Google's SDK data practices described above still apply when ads are used. Parents can contact us with privacy questions.</p>
 
+    <h2>Game Center</h2>
+    <p>Earlier versions offered an optional Game Center sign-in, handled by Apple under Apple's privacy policy. The game never submitted scores or achievements, and current versions do not use Game Center.</p>
+
+    <h2>Keeping and Deleting Your Data</h2>
+    <p>Your game data stays on your iPhone, and in your own iCloud if you turned on sync, until you delete it. Nerdquad holds no copy of it unless you email it to us: a save file you export for support, or the crash reports you choose to send. We use those only to help you and to fix the game, and we delete them if you ask.</p>
+    <ul>
+      <li><strong>Delete your game data:</strong> open the game's Settings and choose <strong>Reset Driver Data</strong>. It deletes the active driver and every driver in Legacy Garage, including cars, parts, results and game cash (bought cash included). With iCloud sync on, the fresh save replaces the synced copy.</li>
+      <li><strong>Delete the iCloud copy:</strong> in iOS Settings, tap your name, then iCloud, then Manage Account Storage (or Saved to iCloud), choose Drag Race Sim and delete its data. Turning off <strong>Sync progress with iCloud</strong> stops new copies but does not remove one already saved.</li>
+      <li><strong>Delete everything on the iPhone:</strong> delete the app. This removes the save and settings. The daily bonus record described above can remain in the Keychain; it holds nothing about you.</li>
+      <li><strong>Advertising data:</strong> Google controls how long it keeps the advertising information it processes, as described in its policies. Withdraw consent with <strong>Ad privacy choices</strong> in Settings.</li>
+      <li><strong>Purchases:</strong> your purchase history is held by Apple under your Apple Account.</li>
+    </ul>
+
     <h2>Changes</h2>
-    <p>This policy may be updated when the app's features or data practices change. The effective date above identifies the current version.</p>
+    <p>This policy may be updated when the app's features or data practices change. The date above identifies the current version.</p>
 
     <h2>Contact</h2>
-    <p>Questions about this policy can be sent to <a href="mailto:jerry.crews1@gmail.com">jerry.crews1@gmail.com</a>.</p>
+    <p>Questions about this policy, or a request about your data, can be sent to <a href="mailto:jerry.crews1@gmail.com">jerry.crews1@gmail.com</a>.</p>
   </main>
 </body>
 </html>
